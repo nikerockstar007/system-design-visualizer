@@ -1,16 +1,116 @@
-# React + Vite
+# 🚀 System Design Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Generate interactive system design diagrams from simple prompts like "Design Uber" or "Design Netflix".
 
-Currently, two official plugins are available:
+This project combines AI + full-stack engineering to transform ideas into scalable architecture visuals.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🧠 AI-powered system design generation  
+- 📊 Interactive architecture diagrams  
+- 💾 Save and manage designs (Supabase DB)  
+- ⚡ Real-time rendering  
+- 🎨 Clean, modern UI  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🏗️ Tech Stack
+
+### Frontend
+- React (Vite)
+- Tailwind CSS
+- React Flow
+
+### Backend
+- Node.js
+- Express
+- OpenAI API
+
+### Database
+- Supabase (PostgreSQL)
+
+---
+
+## 📸 Demo
+
+Example prompt: **Design Uber**
+
+Generated architecture includes:
+- API Gateway
+- Ride Matching Service
+- User & Driver Database
+- Payment Service
+- Redis Cache
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the repo
+git clone https://github.com/nikerockstar007/system-design-visualizer.git
+cd system-design-visualizer
+
+---
+
+### 2. Install dependencies
+
+Frontend:
+npm install
+
+Backend:
+cd server
+npm install
+
+---
+
+### 3. Environment Variables
+
+Create `.env` in root:
+
+OPENAI_API_KEY=your_openai_key
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_key
+
+---
+
+### 4. Run the app
+
+Start backend:
+npm run server
+
+Start frontend:
+npm run dev
+
+---
+
+## 🌐 Deployment
+
+- Frontend → Vercel  
+- Backend → Render  
+- Database → Supabase  
+
+---
+
+## 🚧 Future Improvements
+
+- 🔐 Google Login (Auth)
+- 📁 Shareable design links
+- 📤 Export diagrams (PNG/PDF)
+- 📊 Version history
+- 🤖 Better AI suggestions
+
+---
+
+## 👨‍💻 Author
+
+Nikhil Vishnu Chowdary  
+Master’s in Information Systems (UMBC)  
+Full-stack + AI Enthusiast  
+
+---
+
+## ⭐ Contribute
+
+Feel free to fork and improve 🚀
